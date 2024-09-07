@@ -1,0 +1,20 @@
+{
+  "name": "child_4",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite build && vite",
+    "build": "vite build --watch",
+    "compile": "sass src/scss/main.scss src/css/main.css --watch"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "vite": "^5.4.2"
+  },
+  "devDependencies": {
+    "sass": "^1.77.8",
+    "vite-plugin-full-reload": "^1.2.0"
+  }
+}
